@@ -1,0 +1,1 @@
+{"seed":20260823,"holdout_weeks":26,"ridge_alpha":2.0,"optimizer_step":500,"scenario_multipliers":[0.8,1.0,1.2]}
